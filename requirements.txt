@@ -1,0 +1,15 @@
+opencv-python
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tensorflow
+torch
+torchvision
+mediapipe
+dlib
+face-recognition
+PyPDF2
+kagglehub
+matplotlib 
